@@ -1,4 +1,4 @@
-# Simulim dhe Metoda Numerike — Leksione të rishikuara                                                                             
+# Simulim dhe Metoda Numerike — Leksione të rishikuara                                                                              
        
 Kjo paketë përmban versionin e rishikuar pedagogjikisht të leksioneve për
 lëndën **Simulim dhe Metoda Numerike**. Përmbajtja e zgjeruar dhe derivimet e
